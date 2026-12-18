@@ -1,0 +1,79 @@
+# One entry per paper, newest first within each status.
+# status: "preprint" or "published". links are optional and shown in order.
+# Write your name exactly as "Maricela Best McKay" so it is shown in bold.
+
+- title: "Error whitening: Why Gauss-Newton outperforms Newton"
+  authors: "Maricela Best McKay, Nathan P. Lawrence, Brian Wetton, R. Bhushan Gopaluni"
+  venue: "arXiv:2605.11316,"
+  year: 2026
+  status: preprint
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2605.11316
+
+- title: "Physics Informed Neurally Constructed ODE Networks (PINeCONes)"
+  authors: "Maricela Best McKay, Brian Wetton, Bhushan Gopaluni"
+  venue: "Preprint,"
+  year: 2024
+  status: preprint
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=TB5THwq1sq
+
+- title: "DNN Approximation of Nonlinear Finite Element Equations"
+  authors: "Tuyen Tran, Aidan Hamilton, Maricela Best McKay, Benjamin Quiring, Panayot S. Vassilevski"
+  venue: "arXiv:1911.05240,"
+  year: 2019
+  status: preprint
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/1911.05240
+
+- title: "Learning the Pseudo Two Dimensional model for lithium-ion batteries with State of Health detection"
+  authors: "Maricela Best McKay, Bhushan Gopaluni, Brian Wetton"
+  venue: "Engineering Applications of Artificial Intelligence 163: 113178,"
+  year: 2026
+  status: published
+  links:
+    - label: DOI
+      url: https://doi.org/10.1016/j.engappai.2025.113178
+    - label: arXiv
+      url: https://arxiv.org/abs/2502.14147
+
+- title: "Near-optimal sketchy natural gradients for physics-informed neural networks"
+  authors: "Maricela Best McKay, Avleen Kaur, Chen Greif, Brian Wetton"
+  venue: "International Conference on Machine Learning (ICML), PMLR,"
+  year: 2025
+  status: published
+  links:
+    - label: ICML
+      url: https://icml.cc/virtual/2025/poster/44747
+
+- title: "Learning physics based models of Lithium-ion Batteries"
+  authors: "Maricela Best McKay, Bhushan Gopaluni, Brian Wetton"
+  venue: "IFAC ADCHEM, IFAC-PapersOnLine 54(3): 97–102,"
+  year: 2021
+  status: published
+  links:
+    - label: DOI
+      url: https://doi.org/10.1016/j.ifacol.2021.08.225
+
+- title: "The community code verification exercise for simulating sequences of earthquakes and aseismic slip (SEAS)"
+  authors: "Brittany A. Erickson, et al. (including Maricela Best McKay)"
+  venue: "Seismological Research Letters 91(2A): 874–890,"
+  year: 2020
+  status: published
+  links:
+    - label: DOI
+      url: https://doi.org/10.1785/0220190248
+
+- title: "A Computational Method for Earthquake Cycles within Anisotropic Media"
+  authors: "Maricela Best McKay, Brittany A. Erickson, Jeremy E. Kozdon"
+  venue: "Geophysical Journal International 219: 816–833,"
+  year: 2019
+  status: published
+  links:
+    - label: DOI
+      url: https://doi.org/10.1093/gji/ggz320
+    - label: PDF
+      url: https://ix.cs.uoregon.edu/~bae/resources/Mckay_anisotropic_earthquake_cycles.pdf

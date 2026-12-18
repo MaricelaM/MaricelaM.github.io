@@ -1,0 +1,157 @@
+# The CV page (/cv/) is built from this file, top to bottom.
+# Each entry: title (required), where, detail, when, link — all optional except title.
+# link: {label, url} adds a link after the detail line.
+# A section with no entries is hidden. Publications come from _data/papers.yml
+# and appear after the section marked "papers_after: true".
+
+sections:
+  - title: Positions
+    entries:
+      - title: "Postdoctoral Researcher"
+        where: "CRESCENT (Cascadia Region Earthquake Science Center), Department of Computer Science, University of Oregon"
+        detail: "Dynamic Rupture, Earthquake Cycle, and Tsunamis (DET) group"
+        when: "2026–present"
+      - title: "Graduate Research Assistant"
+        where: "Department of Mathematics, University of British Columbia"
+        detail: "Data Analytics and Intelligent Systems Lab and Li-ion Battery Modeling Group"
+        when: "2019–2022, 2023–2026"
+      - title: "Advanced Battery Engineering Intern"
+        where: "Cummins Inc."
+        detail: "Prediction of capacity fade for lithium-ion batteries. Mentors: Dr. Yujun Wang, Dr. Ruigang Zhang"
+        when: "Summer 2022"
+      - title: "Advanced Battery Engineering Intern"
+        where: "Cummins Inc."
+        detail: "Parameter estimation for lithium-ion batteries. Mentors: Dr. Yujun Wang, Dr. Ruigang Zhang"
+        when: "Summer 2021"
+      - title: "Computational Student Intern"
+        where: "Lawrence Livermore National Laboratory"
+        detail: "Acceleration of numerical methods for PDEs. Mentor: Dr. Panayot Vassilevski"
+        when: "Summer 2019"
+      - title: "Graduate Research Assistant"
+        where: "Fariborz Maseeh Department of Mathematics & Statistics, Portland State University"
+        detail: "Numerical methods for PDEs describing Earth system processes, funded through Dr. Brittany Erickson’s NSF grant"
+        when: "2018–2019"
+
+  - title: Education
+    papers_after: true
+    entries:
+      - title: "PhD in Mathematics"
+        where: "University of British Columbia"
+        detail: "Advisors: Dr. Brian Wetton and Dr. Bhushan Gopaluni. Thesis: Insights into neural network learning of structured models: optimization, architectures, and scientific surrogates"
+        link:
+          label: Thesis
+          url: https://doi.org/10.14288/1.0453206
+        when: "2026"
+      - title: "MS in Mathematics"
+        where: "Portland State University"
+        detail: "Advisor: Dr. Brittany Erickson. Thesis topic: Computational Modeling of the Full Earthquake Cycle"
+        when: "2019"
+      - title: "BS in Mathematics, magna cum laude"
+        where: "Portland State University Honors College"
+        detail: "Advisor: Dr. Brittany Erickson. Thesis: Modeling Anisotropy in the Earthquake Cycle: a Numerical Multiscale Model"
+        link:
+          label: Thesis
+          url: https://pdxscholar.library.pdx.edu/honorstheses/467/
+        when: "2017"
+
+  - title: Selected Talks
+    entries:
+      - title: "Sketchy Natural Gradient descent for PINNs and beyond"
+        where: "Invited talk, University of Maine Colloquium"
+        when: "2025"
+      - title: "Sketchy Natural Gradients for Physics-Informed Neural Networks"
+        where: "Invited talk, SIAM–CAIMS Joint Annual Meeting"
+        when: "2025"
+      - title: "Physics Informed Neurally Constructed ODE Networks (PINeCONes)"
+        where: "Contributed talk, SIAM Pacific Northwest Section Meeting"
+        when: "2023"
+      - title: "Approximation rates and training dynamics for Physics-informed Neural Networks"
+        where: "Invited talk, Canadian Mathematical Society Summer Meeting"
+        when: "2022"
+      - title: "Deep Neural Network Approximation of Li-ion Battery Models"
+        where: "Invited talk, CAIMS Annual Meeting"
+        when: "2021"
+      - title: "A Computational Method for Modeling Anisotropy in the Earthquake Cycle"
+        where: "Poster, SIAM Annual Meeting"
+        when: "2018"
+      - title: "Incorporating anisotropic material properties into simulations of the earthquake cycle"
+        where: "Poster, Southern California Earthquake Center Annual Meeting"
+        when: "2017"
+
+  - title: Teaching
+    entries:
+      - title: "Math 461: Projects in Mathematical Modeling"
+        where: "Teaching assistant, University of British Columbia"
+        when: "2025"
+      - title: "Math 360: Introduction to Mathematical Modeling"
+        where: "Teaching assistant, University of British Columbia"
+        when: "2023, 2024"
+      - title: "Math 210: Introduction to Mathematical Computing"
+        where: "Workshops and labs, University of British Columbia"
+        when: "2020"
+      - title: "Math 110: Differential Calculus"
+        where: "Workshops and labs, University of British Columbia"
+        when: "2019"
+      - title: "Math 251 A+A: Active and Adaptive Differential Calculus"
+        where: "Instructor of record, Portland State University"
+        when: "2019"
+      - title: "Math 111: Introduction to College Math"
+        where: "Instructor of record, Portland State University"
+        when: "2019"
+      - title: "Math 261: Introduction to Linear Algebra"
+        where: "Instructor of record, Portland State University"
+        when: "2018"
+      - title: "Math 251: Differential Calculus"
+        where: "Instructor of record, Portland State University"
+        when: "2017"
+
+  - title: Awards and Honors
+    entries:
+      - title: "President’s Academic Excellence Initiative PhD Award"
+        where: "University of British Columbia"
+        when: "from 2019"
+      - title: "Faculty of Science PhD Tuition Award"
+        where: "University of British Columbia"
+        when: "from 2019"
+      - title: "F.S. Cater Prize in Mathematical Sciences"
+        where: "Portland State University"
+        when: "2019"
+      - title: "GTA Outstanding Teaching Award"
+        where: "Portland State University"
+        when: "2019"
+      - title: "MSRI Summer Graduate School nominee (Polynomial Method)"
+        where: "Portland State University"
+        when: "2019"
+      - title: "Commencement speaker, Honors College graduation ceremony"
+        where: "Portland State University"
+        when: "2017"
+
+  - title: Service and Leadership
+    entries:
+      - title: "Secretary, SIAM UBC Chapter"
+        when: "2025–2026"
+      - title: "Co-organizer, UBC Applied Mathematics Meeting"
+        when: "2025"
+      - title: "UBC Math Equity, Diversity and Inclusion Committee"
+        when: "2021–2022"
+      - title: "Mentor, REX Undergraduate Research Opportunities"
+        when: "2021"
+      - title: "Student Committee, UBC Institute of Applied Mathematics"
+        when: "2019–2022"
+      - title: "Principal organizer, Student Days activities, SIAM Annual Meeting"
+        when: "2018"
+      - title: "Invited speaker, Girls Inc. Eureka! summer program"
+        where: "Led a weeklong workshop on learning to code in Python"
+        when: "2018"
+      - title: "Secretary, SIAM PSU Chapter"
+        when: "2017–2019"
+      - title: "Co-organizer, Portland Tango Festival"
+        when: "2015, 2016"
+
+  - title: Skills
+    entries:
+      - title: "Computing"
+        where: "MATLAB, Python (JAX, PyTorch), Julia, C, LaTeX"
+      - title: "Languages"
+        where: "English and Spanish"
+

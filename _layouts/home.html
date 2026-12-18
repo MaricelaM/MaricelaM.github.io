@@ -1,0 +1,47 @@
+---
+layout: base
+---
+  <header class="wrap hero">
+    {% if page.photo %}<img class="photo" src="{{ base_path }}/images/{{ page.photo }}" alt="{{ site.author.name }}">{% endif %}
+    <div>
+      <h1>{{ site.author.name }}</h1>
+      <p class="titleline">{{ page.position }}{% if page.affiliation %}, {{ page.affiliation }}{% endif %}</p>
+      {% if page.pitch %}<p class="pitch">{{ page.pitch }}</p>{% endif %}
+      <p class="quicklinks">
+        {% for link in page.links %}
+          {% if link.url contains "://" %}
+            <a class="pill" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
+          {% else %}
+            <a class="pill" href="{{ base_path }}{{ link.url }}">{{ link.label }}</a>
+          {% endif %}
+        {% endfor %}
+        {% assign primary = site.contact_emails | first %}{% if primary %}{% include email.html user=primary.user domain=primary.domain class="pill" %}{% endif %}
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="research">
+      <h2>Research</h2>
+      <div class="prose">
+        {{ content }}
+      </div>
+    </section>
+
+    {% if site.data.papers.size > 0 %}
+    <section id="papers">
+      <h2>Papers</h2>
+      {% include paper-list.html %}
+    </section>
+    {% endif %}
+
+    {% if site.contact_emails %}
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="prose">
+        <p>Email: {% for address in site.contact_emails %}{% include email.html user=address.user domain=address.domain %}{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</p>
+        {% if page.office %}<p>Office: {{ page.office }}</p>{% endif %}
+      </div>
+    </section>
+    {% endif %}
+  </main>

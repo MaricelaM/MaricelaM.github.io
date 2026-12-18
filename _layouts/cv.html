@@ -1,0 +1,38 @@
+---
+layout: base
+---
+  <main class="wrap cv">
+    <header class="cv-head">
+      <h1>Curriculum Vitae</h1>
+      {% if page.pdf %}<a class="pill" href="{{ base_path }}{{ page.pdf }}">Download PDF</a>{% endif %}
+    </header>
+
+    {% for section in site.data.cv.sections %}
+      {% if section.entries.size > 0 %}
+      <section>
+        <h2>{{ section.title }}</h2>
+        <ul class="entries">
+          {% for entry in section.entries %}
+          <li>
+            <div>
+              <span class="entry-title">{{ entry.title }}</span>
+              {% if entry.where %}<span class="entry-where">{{ entry.where }}</span>{% endif %}
+              {% if entry.detail %}<span class="entry-detail">{{ entry.detail }}</span>{% endif %}
+              {% if entry.link %}<span class="entry-detail"><a href="{{ entry.link.url }}" target="_blank" rel="noopener">{{ entry.link.label }}</a></span>{% endif %}
+            </div>
+            <span class="entry-when">{{ entry.when }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+      {% if section.papers_after and site.data.papers.size > 0 %}
+      <section>
+        <h2>Publications</h2>
+        {% include paper-list.html %}
+      </section>
+      {% endif %}
+    {% endfor %}
+
+    {{ content }}
+  </main>
