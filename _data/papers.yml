@@ -11,14 +11,15 @@
     - label: arXiv
       url: https://arxiv.org/abs/2605.11316
 
-- title: "Physics Informed Neurally Constructed ODE Networks (PINeCONes)"
-  authors: "Maricela Best McKay, Brian Wetton, Bhushan Gopaluni"
-  venue: "Preprint,"
-  year: 2024
-  status: preprint
-  links:
-    - label: OpenReview
-      url: https://openreview.net/forum?id=TB5THwq1sq
+# Hidden for now; uncomment to show it again.
+# - title: "Physics Informed Neurally Constructed ODE Networks (PINeCONes)"
+#   authors: "Maricela Best McKay, Brian Wetton, Bhushan Gopaluni"
+#   venue: "Preprint,"
+#   year: 2024
+#   status: preprint
+#   links:
+#     - label: OpenReview
+#       url: https://openreview.net/forum?id=TB5THwq1sq
 
 - title: "DNN Approximation of Nonlinear Finite Element Equations"
   authors: "Tuyen Tran, Aidan Hamilton, Maricela Best McKay, Benjamin Quiring, Panayot S. Vassilevski"
